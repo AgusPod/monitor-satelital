@@ -1,10 +1,10 @@
 {
-  "fecha": "2026-12-02",
+  "fecha": "2026-12-03",
   "lotes": [
     {
       "id": "demo",
       "nombre": "Lote demo (Pampa)",
-      "tile": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/c438120f51c40e24c3fe83ec5c13d9f8-625acecb68ee07449ea13427c34c5b0c/tiles/{z}/{x}/{y}",
+      "tile": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/922d0fca867e6aa3bd3aee7083f22ac5-349dda1004e2ba8ec69f9e5103c4f0ce/tiles/{z}/{x}/{y}",
       "zonas": [
         {
           "zona": 0,
@@ -24,51 +24,51 @@
       ],
       "serie": [
         {
-          "fecha": "2026-01-06",
+          "fecha": "2026-01-07",
           "ndvi": 0.435
         },
         {
-          "fecha": "2026-02-05",
+          "fecha": "2026-02-06",
           "ndvi": 0.379
         },
         {
-          "fecha": "2026-03-07",
+          "fecha": "2026-03-08",
           "ndvi": 0.438
         },
         {
-          "fecha": "2026-04-06",
+          "fecha": "2026-04-07",
           "ndvi": 0.464
         },
         {
-          "fecha": "2026-05-06",
+          "fecha": "2026-05-07",
           "ndvi": 0.472
         },
         {
-          "fecha": "2026-06-05",
+          "fecha": "2026-06-06",
           "ndvi": 0.409
         },
         {
-          "fecha": "2026-07-05",
+          "fecha": "2026-07-06",
           "ndvi": 0.389
         },
         {
-          "fecha": "2026-08-04",
+          "fecha": "2026-08-05",
           "ndvi": 0.194
         },
         {
-          "fecha": "2026-09-03",
+          "fecha": "2026-09-04",
           "ndvi": 0.388
         },
         {
-          "fecha": "2026-10-03",
+          "fecha": "2026-10-04",
           "ndvi": 0.374
         },
         {
-          "fecha": "2026-11-02",
+          "fecha": "2026-11-03",
           "ndvi": 0.447
         },
         {
-          "fecha": "2026-12-02",
+          "fecha": "2026-12-03",
           "ndvi": 0.451
         }
       ],

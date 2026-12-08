@@ -719,5 +719,12 @@
     "deptos_granizo": 179,
     "deptos_helada_bajo0": 22,
     "deptos_inundacion": 40
+  },
+  {
+    "fecha": "2026-12-08",
+    "ndvi_medio": 0.419,
+    "deptos_granizo": 105,
+    "deptos_helada_bajo0": 27,
+    "deptos_inundacion": 40
   }
 ]

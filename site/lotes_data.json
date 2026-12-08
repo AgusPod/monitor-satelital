@@ -4,7 +4,7 @@
     {
       "id": "demo",
       "nombre": "Lote demo (Pampa)",
-      "tile": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/dd6c1b3ef655e7cbebfb59f1cca9d344-985b951c7908b933cb3feebb92049b3f/tiles/{z}/{x}/{y}",
+      "tile": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/f3279533f656d2aaa1df1f3e67c45b5d-70efe67eb906705b914208fe73cabc26/tiles/{z}/{x}/{y}",
       "zonas": [
         {
           "zona": 0,

@@ -722,9 +722,9 @@
   },
   {
     "fecha": "2026-12-08",
-    "ndvi_medio": 0.419,
+    "ndvi_medio": 0.424,
     "deptos_granizo": 105,
-    "deptos_helada_bajo0": 27,
+    "deptos_helada_bajo0": 21,
     "deptos_inundacion": 40
   }
 ]

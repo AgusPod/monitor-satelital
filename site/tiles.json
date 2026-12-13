@@ -1,493 +1,437 @@
 {
-  "fecha": "2026-12-11",
+  "fecha": "2026-12-13",
   "ventana_dias": 15,
   "tiles": {
-    "NDVI_s2": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/39bc5bdd5269f9b1ca2ad84bf59faa26-58f958da9f12d05772a8643cf58b07b1/tiles/{z}/{x}/{y}",
-    "EVI_s2": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/dc5e0953b625545130d79669069c6514-b20e681a10915f04cb5a7e8d7e4c9d66/tiles/{z}/{x}/{y}",
-    "NDWI_s2": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/e7cc59f840c4ba47acf4f0c23f06dff4-66c120cdf42b508d48597544810cdebb/tiles/{z}/{x}/{y}",
-    "MNDWI_s2": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/43f7df1124b977c987628e73ce72d667-5726b988931c6d1ca99416019b9a1876/tiles/{z}/{x}/{y}",
-    "NDVI_modis": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/7c4128300687189fb9169007a2d535fc-50152066622a974a6e4cfb1c243e3e4d/tiles/{z}/{x}/{y}",
-    "lluvia_chirps": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/93e6dbe8d9c24077118388986168a2e9-05f2d9965a14e38791f0a139b4ac852e/tiles/{z}/{x}/{y}",
-    "lluvia_era5": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/09901cc88227975fca293020a70c4008-d2926c56d86d638ccfaf98d9787bc9a9/tiles/{z}/{x}/{y}",
-    "topo_elevacion": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/314302b2aa7e0e20ce776b5be0b7ae95-d5585c470039b3c6baa2f819f8e7c6b9/tiles/{z}/{x}/{y}",
-    "topo_pendiente": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/9928522cf0f2e6b60d8ffcfd97a3c060-fcd842aefc5b9aa4ce3b2ca36bd93166/tiles/{z}/{x}/{y}",
-    "topo_sombreado": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/4cc7879c6bfc7a0f990f556b44b4ee6e-e2fe76b699ca62acd7c328177980182f/tiles/{z}/{x}/{y}",
-    "topo_relieve": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/ed1884497a350ef4e55d89b81bf11241-c113d1c94824178f0b5894b1bc18bed0/tiles/{z}/{x}/{y}",
-    "granizo_ayer": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/c11870f0c621e5fc417fdd48d536120e-7e062e3b040f3761b3d3e8bbe845cd41/tiles/{z}/{x}/{y}",
-    "lluvia_imerg72": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/0dfae9450f901960a953ad6a10b55393-f862003f4286f1ef2852727edbe2e4d4/tiles/{z}/{x}/{y}",
-    "agua_s1": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/62d6fcdda4935c05681f7caaab037252-de60b58958151908168a397056bbc84b/tiles/{z}/{x}/{y}",
-    "agua_nueva": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/f43166a4d63bd4d4cfbbe339a65e6084-5bafe90b1aba09054e1ac3305c5fa5ce/tiles/{z}/{x}/{y}",
-    "zonas_bajas": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/763316ad6de46fb96114c4c526e1b8cc-a873af4c3a95603e4be850960d44f860/tiles/{z}/{x}/{y}"
+    "NDVI_s2": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/27e00515a84af5e3453962a5443d0ae4-dd6e6b588265eb14529747f7b68c7233/tiles/{z}/{x}/{y}",
+    "EVI_s2": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/51e9c04e7cd09dd53dbaa0424c710a43-8a0c49d7da95736165ce00c9c3918608/tiles/{z}/{x}/{y}",
+    "NDWI_s2": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/eba9769488e044bf2d69f8d94a98cbc1-d5e0c6b5bbe3205a76d5ca5f94c091b8/tiles/{z}/{x}/{y}",
+    "MNDWI_s2": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/c9e17d630c3b4dec8d91ee6fc07bf4bc-988dbc6322a9f1d39496d49fa6ee451d/tiles/{z}/{x}/{y}",
+    "NDVI_modis": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/3ef1389c4efd4a7b7c3941222b86daa3-87ea5268babd96601b66f5441cec0b5f/tiles/{z}/{x}/{y}",
+    "lluvia_chirps": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/d7c6231c75c78f2bbd4b61bcc0b961cb-1a605bd1be4411a4e55e25ad797a34b8/tiles/{z}/{x}/{y}",
+    "lluvia_era5": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/8e27634f6c2494bf82e647e33fe69802-f51fc5e989992447664bf7fa601391a2/tiles/{z}/{x}/{y}",
+    "topo_elevacion": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/314302b2aa7e0e20ce776b5be0b7ae95-7ab01f8b375d369064f9e615bc78b5d5/tiles/{z}/{x}/{y}",
+    "topo_pendiente": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/9928522cf0f2e6b60d8ffcfd97a3c060-8f45e48256523fbbe3b018d449dcebd4/tiles/{z}/{x}/{y}",
+    "topo_sombreado": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/4cc7879c6bfc7a0f990f556b44b4ee6e-94b1ce38313691d551fa402aa85912ae/tiles/{z}/{x}/{y}",
+    "topo_relieve": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/ed1884497a350ef4e55d89b81bf11241-f067e6df2c651501907e1eb1a14fedb9/tiles/{z}/{x}/{y}",
+    "granizo_ayer": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/2bddb98eb35fc644fd891069c0d46a0d-9c1a019661e2b6cf08fe6f8d096116a6/tiles/{z}/{x}/{y}",
+    "lluvia_imerg72": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/2bbdbdbd0fc96ee2fc6009fab36ab43e-377a7a783b3748436b169ed0cce897d8/tiles/{z}/{x}/{y}",
+    "agua_s1": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/a8c28caf032b0599839679fab2cd5ec9-785976093e50ab6ae1865177c008e62a/tiles/{z}/{x}/{y}",
+    "agua_nueva": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/19e59b65aadd0c343da2db9dc76fab20-754de6bd6efddcd2557014dd303d260c/tiles/{z}/{x}/{y}",
+    "zonas_bajas": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/763316ad6de46fb96114c4c526e1b8cc-42517f5404726ee14c754a56ff5e3239/tiles/{z}/{x}/{y}"
   },
   "rangos": {
-    "NDVI_s2": "2026-11-26 a 2026-12-11",
-    "EVI_s2": "2026-11-26 a 2026-12-11",
-    "NDWI_s2": "2026-11-26 a 2026-12-11",
-    "MNDWI_s2": "2026-11-26 a 2026-12-11",
-    "NDVI_modis": "2026-09-22 a 2026-12-11",
-    "lluvia_chirps": "2026-10-12 a 2026-12-11",
-    "lluvia_era5": "2026-10-12 a 2026-12-11",
+    "NDVI_s2": "2026-11-28 a 2026-12-13",
+    "EVI_s2": "2026-11-28 a 2026-12-13",
+    "NDWI_s2": "2026-11-28 a 2026-12-13",
+    "MNDWI_s2": "2026-11-28 a 2026-12-13",
+    "NDVI_modis": "2026-09-24 a 2026-12-13",
+    "lluvia_chirps": "2026-10-14 a 2026-12-13",
+    "lluvia_era5": "2026-10-14 a 2026-12-13",
     "topo_elevacion": "capa estatica (Copernicus DEM 30 m)",
     "topo_pendiente": "capa estatica (Copernicus DEM 30 m)",
     "topo_sombreado": "capa estatica (Copernicus DEM 30 m)",
     "topo_relieve": "capa estatica (Copernicus DEM 30 m)",
-    "granizo_ayer": "2026-12-10",
-    "lluvia_imerg72": "2026-12-08 a 2026-12-11",
-    "agua_s1": "2026-11-29 a 2026-12-11",
-    "agua_nueva": "2026-11-29 a 2026-12-11",
+    "granizo_ayer": "2026-12-12",
+    "lluvia_imerg72": "2026-12-10 a 2026-12-13",
+    "agua_s1": "2026-12-01 a 2026-12-13",
+    "agua_nueva": "2026-12-01 a 2026-12-13",
     "zonas_bajas": "capa estatica (HAND, MERIT Hydro)"
   },
   "granizo": {
-    "fecha": "2026-12-10",
+    "fecha": "2026-12-12",
     "umbral_c": -58,
-    "superficie_ha": 43770086,
+    "superficie_ha": 45183726,
     "superficie_agricola_ha": null,
     "fuente_uso_suelo": "MapBiomas Argentina Coleccion 2",
     "departamentos": [
       {
-        "departamento": "Rivadavia",
-        "provincia": "Salta",
-        "tmin_c": -91.9,
-        "severidad": "granizo grande probable",
-        "btd_c": 2.1,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Anta",
-        "provincia": "Salta",
-        "tmin_c": -86.1,
-        "severidad": "granizo grande probable",
-        "btd_c": 1.6,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Pilagas",
-        "provincia": "Formosa",
-        "tmin_c": -85.4,
-        "severidad": "granizo grande probable",
-        "btd_c": 1.9,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Oran",
-        "provincia": "Salta",
-        "tmin_c": -84.8,
-        "severidad": "granizo grande probable",
-        "btd_c": 2.4,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Patino",
-        "provincia": "Formosa",
-        "tmin_c": -81.6,
-        "severidad": "granizo grande probable",
-        "btd_c": 2.2,
-        "alta_confianza": true
-      },
-      {
         "departamento": "Pilcomayo",
         "provincia": "Formosa",
-        "tmin_c": -81.6,
+        "tmin_c": -83.7,
         "severidad": "granizo grande probable",
-        "btd_c": 1.4,
-        "alta_confianza": true
+        "btd_c": 3.5,
+        "alta_confianza": false
       },
       {
-        "departamento": "General Guemes",
-        "provincia": "Chaco",
-        "tmin_c": -80.8,
-        "severidad": "granizo grande probable",
-        "btd_c": 2.0,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Pellegrini",
-        "provincia": "Santiago Del Estero",
-        "tmin_c": -80.0,
-        "severidad": "granizo grande probable",
-        "btd_c": 1.8,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Copo",
-        "provincia": "Santiago Del Estero",
-        "tmin_c": -78.6,
-        "severidad": "granizo grande probable",
-        "btd_c": 1.3,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Bermejo",
-        "provincia": "Formosa",
-        "tmin_c": -77.0,
-        "severidad": "granizo grande probable",
-        "btd_c": 1.8,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Matacos",
-        "provincia": "Formosa",
-        "tmin_c": -77.0,
+        "departamento": "Feliciano",
+        "provincia": "Entre Rios",
+        "tmin_c": -82.4,
         "severidad": "granizo grande probable",
         "btd_c": 1.2,
         "alta_confianza": true
       },
       {
-        "departamento": "Ramon Lista",
-        "provincia": "Formosa",
-        "tmin_c": -77.0,
+        "departamento": "La Paz",
+        "provincia": "Entre Rios",
+        "tmin_c": -81.9,
         "severidad": "granizo grande probable",
-        "btd_c": 2.8,
+        "btd_c": 1.9,
         "alta_confianza": true
       },
       {
-        "departamento": "Rosario de la Frontera",
-        "provincia": "Salta",
-        "tmin_c": -77.0,
-        "severidad": "granizo grande probable",
-        "btd_c": 2.3,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Alberdi",
-        "provincia": "Santiago Del Estero",
-        "tmin_c": -75.6,
-        "severidad": "granizo grande probable",
-        "btd_c": 1.4,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "General Jose de San Martin",
-        "provincia": "Salta",
-        "tmin_c": -74.8,
-        "severidad": "granizo grande probable",
-        "btd_c": 2.3,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Jimenez",
-        "provincia": "Santiago Del Estero",
-        "tmin_c": -74.3,
-        "severidad": "granizo grande probable",
-        "btd_c": 1.8,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Burruyacu",
-        "provincia": "Tucuman",
-        "tmin_c": -74.1,
-        "severidad": "granizo grande probable",
-        "btd_c": 2.6,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Guasayan",
-        "provincia": "Santiago Del Estero",
-        "tmin_c": -72.8,
+        "departamento": "San Javier",
+        "provincia": "Santa Fe",
+        "tmin_c": -81.6,
         "severidad": "granizo grande probable",
         "btd_c": 1.7,
         "alta_confianza": true
       },
       {
-        "departamento": "Monteros",
-        "provincia": "Tucuman",
-        "tmin_c": -72.8,
-        "severidad": "granizo grande probable",
-        "btd_c": 1.1,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Capital",
-        "provincia": "Santiago Del Estero",
-        "tmin_c": -72.5,
+        "departamento": "Curuzu Cuatia",
+        "provincia": "Corrientes",
+        "tmin_c": -81.0,
         "severidad": "granizo grande probable",
         "btd_c": 1.6,
         "alta_confianza": true
       },
       {
-        "departamento": "Rio Hondo",
-        "provincia": "Santiago Del Estero",
-        "tmin_c": -72.2,
-        "severidad": "granizo grande probable",
-        "btd_c": 1.5,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Leales",
-        "provincia": "Tucuman",
-        "tmin_c": -71.4,
-        "severidad": "granizo grande probable",
-        "btd_c": 1.1,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Banda",
-        "provincia": "Santiago Del Estero",
-        "tmin_c": -71.1,
+        "departamento": "Sauce",
+        "provincia": "Corrientes",
+        "tmin_c": -81.0,
         "severidad": "granizo grande probable",
         "btd_c": 1.4,
         "alta_confianza": true
       },
       {
-        "departamento": "Almirante Brown",
-        "provincia": "Chaco",
-        "tmin_c": -70.7,
+        "departamento": "Esquina",
+        "provincia": "Corrientes",
+        "tmin_c": -78.3,
         "severidad": "granizo grande probable",
-        "btd_c": 1.6,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Formosa",
-        "provincia": "Formosa",
-        "tmin_c": -70.2,
-        "severidad": "granizo grande probable",
-        "btd_c": 1.8,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Ayacucho",
-        "provincia": "San Luis",
-        "tmin_c": -70.1,
-        "severidad": "granizo grande probable",
-        "btd_c": 1.3,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Figueroa",
-        "provincia": "Santiago Del Estero",
-        "tmin_c": -70.0,
-        "severidad": "granizo probable",
-        "btd_c": 1.4,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Moreno",
-        "provincia": "Santiago Del Estero",
-        "tmin_c": -69.8,
-        "severidad": "granizo probable",
-        "btd_c": 1.4,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Silpica",
-        "provincia": "Santiago Del Estero",
-        "tmin_c": -69.5,
-        "severidad": "granizo probable",
-        "btd_c": 1.6,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Graneros",
-        "provincia": "Tucuman",
-        "tmin_c": -69.5,
-        "severidad": "granizo probable",
-        "btd_c": 1.6,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "San Martin",
-        "provincia": "Santiago Del Estero",
-        "tmin_c": -69.2,
-        "severidad": "granizo probable",
-        "btd_c": 1.4,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Simoca",
-        "provincia": "Tucuman",
-        "tmin_c": -69.1,
-        "severidad": "granizo probable",
-        "btd_c": 1.1,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Loreto",
-        "provincia": "Santiago Del Estero",
-        "tmin_c": -68.8,
-        "severidad": "granizo probable",
-        "btd_c": 1.6,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Robles",
-        "provincia": "Santiago Del Estero",
-        "tmin_c": -68.4,
-        "severidad": "granizo probable",
-        "btd_c": 1.5,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "25 de Mayo",
-        "provincia": "San Juan",
-        "tmin_c": -68.2,
-        "severidad": "granizo probable",
         "btd_c": 2.2,
         "alta_confianza": true
       },
       {
-        "departamento": "Chicligasta",
-        "provincia": "Tucuman",
-        "tmin_c": -68.2,
-        "severidad": "granizo probable",
-        "btd_c": 1.4,
+        "departamento": "Monte Caseros",
+        "provincia": "Corrientes",
+        "tmin_c": -78.1,
+        "severidad": "granizo grande probable",
+        "btd_c": 0.8,
         "alta_confianza": true
       },
       {
-        "departamento": "Famailla",
-        "provincia": "Tucuman",
-        "tmin_c": -68.1,
-        "severidad": "granizo probable",
-        "btd_c": 1.5,
+        "departamento": "Ituzaingo",
+        "provincia": "Corrientes",
+        "tmin_c": -77.8,
+        "severidad": "granizo grande probable",
+        "btd_c": 1.9,
         "alta_confianza": true
       },
       {
-        "departamento": "Libertador General San Martin",
-        "provincia": "Chaco",
-        "tmin_c": -67.9,
-        "severidad": "granizo probable",
+        "departamento": "San Martin",
+        "provincia": "Corrientes",
+        "tmin_c": -77.5,
+        "severidad": "granizo grande probable",
+        "btd_c": 2.5,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Santo Tome",
+        "provincia": "Corrientes",
+        "tmin_c": -77.5,
+        "severidad": "granizo grande probable",
         "btd_c": 1.7,
         "alta_confianza": true
       },
       {
-        "departamento": "Pirane",
-        "provincia": "Formosa",
-        "tmin_c": -67.9,
-        "severidad": "granizo probable",
+        "departamento": "San Justo",
+        "provincia": "Santa Fe",
+        "tmin_c": -77.4,
+        "severidad": "granizo grande probable",
         "btd_c": 1.6,
         "alta_confianza": true
       },
       {
-        "departamento": "Vinchina",
-        "provincia": "La Rioja",
-        "tmin_c": -67.9,
-        "severidad": "granizo probable",
-        "btd_c": 2.1,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Maipu",
-        "provincia": "Chaco",
-        "tmin_c": -67.8,
-        "severidad": "granizo probable",
+        "departamento": "San Miguel",
+        "provincia": "Corrientes",
+        "tmin_c": -76.1,
+        "severidad": "granizo grande probable",
         "btd_c": 1.8,
         "alta_confianza": true
       },
       {
-        "departamento": "Choya",
-        "provincia": "Santiago Del Estero",
-        "tmin_c": -67.6,
-        "severidad": "granizo probable",
+        "departamento": "General Manuel Belgrano",
+        "provincia": "Misiones",
+        "tmin_c": -75.3,
+        "severidad": "granizo grande probable",
         "btd_c": 1.5,
         "alta_confianza": true
       },
       {
-        "departamento": "Sarmiento",
-        "provincia": "Santiago Del Estero",
-        "tmin_c": -67.6,
-        "severidad": "granizo probable",
-        "btd_c": 1.4,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Belgrano",
-        "provincia": "San Luis",
-        "tmin_c": -67.5,
-        "severidad": "granizo probable",
-        "btd_c": 1.3,
+        "departamento": "Federal",
+        "provincia": "Entre Rios",
+        "tmin_c": -74.5,
+        "severidad": "granizo grande probable",
+        "btd_c": 1.5,
         "alta_confianza": true
       },
       {
         "departamento": "Iguazu",
         "provincia": "Misiones",
-        "tmin_c": -67.4,
+        "tmin_c": -74.3,
+        "severidad": "granizo grande probable",
+        "btd_c": 1.6,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Federacion",
+        "provincia": "Entre Rios",
+        "tmin_c": -73.7,
+        "severidad": "granizo grande probable",
+        "btd_c": 1.0,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Concepcion",
+        "provincia": "Corrientes",
+        "tmin_c": -73.3,
+        "severidad": "granizo grande probable",
+        "btd_c": 2.5,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "San Cristobal",
+        "provincia": "Santa Fe",
+        "tmin_c": -73.2,
+        "severidad": "granizo grande probable",
+        "btd_c": 1.8,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "San Ignacio",
+        "provincia": "Misiones",
+        "tmin_c": -72.9,
+        "severidad": "granizo grande probable",
+        "btd_c": 1.7,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Capital",
+        "provincia": "Misiones",
+        "tmin_c": -72.3,
+        "severidad": "granizo grande probable",
+        "btd_c": 1.6,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Garay",
+        "provincia": "Santa Fe",
+        "tmin_c": -72.3,
+        "severidad": "granizo grande probable",
+        "btd_c": 1.8,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Belgrano",
+        "provincia": "San Luis",
+        "tmin_c": -72.1,
+        "severidad": "granizo grande probable",
+        "btd_c": 2.1,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Rio Cuarto",
+        "provincia": "Cordoba",
+        "tmin_c": -71.9,
+        "severidad": "granizo grande probable",
+        "btd_c": 1.4,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Candelaria",
+        "provincia": "Misiones",
+        "tmin_c": -70.9,
+        "severidad": "granizo grande probable",
+        "btd_c": 1.6,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "General Alvear",
+        "provincia": "Corrientes",
+        "tmin_c": -70.8,
+        "severidad": "granizo grande probable",
+        "btd_c": 1.7,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Juan Martin de Pueyrredon",
+        "provincia": "San Luis",
+        "tmin_c": -70.6,
+        "severidad": "granizo grande probable",
+        "btd_c": 1.4,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "General Paz",
+        "provincia": "Corrientes",
+        "tmin_c": -70.3,
+        "severidad": "granizo grande probable",
+        "btd_c": 1.7,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Mburucuya",
+        "provincia": "Corrientes",
+        "tmin_c": -70.3,
+        "severidad": "granizo grande probable",
+        "btd_c": 1.8,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Paso de los Libres",
+        "provincia": "Corrientes",
+        "tmin_c": -70.3,
+        "severidad": "granizo grande probable",
+        "btd_c": 1.8,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Eldorado",
+        "provincia": "Misiones",
+        "tmin_c": -70.3,
+        "severidad": "granizo grande probable",
+        "btd_c": 1.8,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Pilagas",
+        "provincia": "Formosa",
+        "tmin_c": -70.2,
+        "severidad": "granizo grande probable",
+        "btd_c": 2.1,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Patino",
+        "provincia": "Formosa",
+        "tmin_c": -70.1,
+        "severidad": "granizo grande probable",
+        "btd_c": 2.4,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Juarez Celman",
+        "provincia": "Cordoba",
+        "tmin_c": -70.0,
         "severidad": "granizo probable",
         "btd_c": 1.3,
         "alta_confianza": true
       },
       {
-        "departamento": "25 de Mayo",
-        "provincia": "Chaco",
-        "tmin_c": -67.3,
-        "severidad": "granizo probable",
-        "btd_c": 2.3,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Arauco",
-        "provincia": "La Rioja",
-        "tmin_c": -67.3,
-        "severidad": "granizo probable",
-        "btd_c": 2.0,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Atamisqui",
-        "provincia": "Santiago Del Estero",
-        "tmin_c": -67.3,
+        "departamento": "Apostoles",
+        "provincia": "Misiones",
+        "tmin_c": -70.0,
         "severidad": "granizo probable",
         "btd_c": 1.6,
         "alta_confianza": true
       },
       {
-        "departamento": "Poman",
-        "provincia": "Catamarca",
-        "tmin_c": -67.2,
-        "severidad": "granizo probable",
-        "btd_c": 1.8,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Quitilipi",
-        "provincia": "Chaco",
-        "tmin_c": -67.0,
-        "severidad": "granizo probable",
-        "btd_c": 1.9,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Santa Barbara",
-        "provincia": "Jujuy",
-        "tmin_c": -67.0,
-        "severidad": "granizo probable",
-        "btd_c": 3.3,
-        "alta_confianza": false
-      },
-      {
-        "departamento": "Libertador General San  Martin",
+        "departamento": "Concepcion",
         "provincia": "Misiones",
-        "tmin_c": -66.8,
+        "tmin_c": -70.0,
         "severidad": "granizo probable",
-        "btd_c": 1.4,
+        "btd_c": 1.6,
         "alta_confianza": true
       },
       {
-        "departamento": "Avellaneda",
-        "provincia": "Santiago Del Estero",
-        "tmin_c": -66.8,
+        "departamento": "General Villegas",
+        "provincia": "Buenos Aires",
+        "tmin_c": -69.8,
+        "severidad": "granizo probable",
+        "btd_c": 0.8,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Obera",
+        "provincia": "Misiones",
+        "tmin_c": -69.8,
+        "severidad": "granizo probable",
+        "btd_c": 1.6,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "General Pedernera",
+        "provincia": "San Luis",
+        "tmin_c": -69.7,
         "severidad": "granizo probable",
         "btd_c": 1.3,
         "alta_confianza": true
       },
       {
-        "departamento": "Laishi",
-        "provincia": "Formosa",
-        "tmin_c": -66.6,
-        "severidad": "granizo probable",
-        "btd_c": 1.7,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Sargento Cabral",
-        "provincia": "Chaco",
-        "tmin_c": -66.4,
+        "departamento": "La Capital",
+        "provincia": "Santa Fe",
+        "tmin_c": -69.6,
         "severidad": "granizo probable",
         "btd_c": 1.5,
         "alta_confianza": true
       },
       {
-        "departamento": "Castro Barros",
-        "provincia": "La Rioja",
-        "tmin_c": -66.3,
+        "departamento": "San Jeronimo",
+        "provincia": "Santa Fe",
+        "tmin_c": -69.6,
+        "severidad": "granizo probable",
+        "btd_c": 1.4,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Concordia",
+        "provincia": "Entre Rios",
+        "tmin_c": -69.3,
+        "severidad": "granizo probable",
+        "btd_c": 1.1,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "La Paz",
+        "provincia": "Mendoza",
+        "tmin_c": -69.2,
+        "severidad": "granizo probable",
+        "btd_c": 1.7,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Empedrado",
+        "provincia": "Corrientes",
+        "tmin_c": -69.0,
+        "severidad": "granizo probable",
+        "btd_c": 1.9,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Saladas",
+        "provincia": "Corrientes",
+        "tmin_c": -69.0,
+        "severidad": "granizo probable",
+        "btd_c": 2.4,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Leandro N. Alem",
+        "provincia": "Misiones",
+        "tmin_c": -68.9,
+        "severidad": "granizo probable",
+        "btd_c": 1.5,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "San Javier",
+        "provincia": "Misiones",
+        "tmin_c": -68.9,
+        "severidad": "granizo probable",
+        "btd_c": 1.6,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Beron de Astrada",
+        "provincia": "Corrientes",
+        "tmin_c": -68.8,
+        "severidad": "granizo probable",
+        "btd_c": 1.9,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "San Pedro",
+        "provincia": "Misiones",
+        "tmin_c": -68.6,
         "severidad": "granizo probable",
         "btd_c": 1.7,
         "alta_confianza": true
@@ -495,1042 +439,1242 @@
       {
         "departamento": "Montecarlo",
         "provincia": "Misiones",
-        "tmin_c": -66.2,
+        "tmin_c": -68.4,
+        "severidad": "granizo probable",
+        "btd_c": 2.1,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Ayacucho",
+        "provincia": "San Luis",
+        "tmin_c": -68.3,
+        "severidad": "granizo probable",
+        "btd_c": 2.4,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Coronel Pringles",
+        "provincia": "San Luis",
+        "tmin_c": -68.3,
         "severidad": "granizo probable",
         "btd_c": 1.4,
         "alta_confianza": true
       },
       {
-        "departamento": "Iruya",
-        "provincia": "Salta",
-        "tmin_c": -66.2,
+        "departamento": "San Salvador",
+        "provincia": "Entre Rios",
+        "tmin_c": -68.0,
         "severidad": "granizo probable",
-        "btd_c": 1.8,
+        "btd_c": 1.5,
         "alta_confianza": true
       },
       {
-        "departamento": "Santa Victoria",
-        "provincia": "Salta",
-        "tmin_c": -66.2,
+        "departamento": "Nogoya",
+        "provincia": "Entre Rios",
+        "tmin_c": -68.0,
         "severidad": "granizo probable",
-        "btd_c": 1.7,
+        "btd_c": 1.0,
         "alta_confianza": true
       },
       {
-        "departamento": "Andalgala",
-        "provincia": "Catamarca",
-        "tmin_c": -66.0,
+        "departamento": "Formosa",
+        "provincia": "Formosa",
+        "tmin_c": -67.9,
+        "severidad": "granizo probable",
+        "btd_c": 2.5,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Diamante",
+        "provincia": "Entre Rios",
+        "tmin_c": -67.8,
+        "severidad": "granizo probable",
+        "btd_c": 1.1,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Lavalle",
+        "provincia": "Mendoza",
+        "tmin_c": -67.5,
+        "severidad": "granizo probable",
+        "btd_c": 2.4,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "25 de Mayo",
+        "provincia": "Misiones",
+        "tmin_c": -67.5,
         "severidad": "granizo probable",
         "btd_c": 1.6,
         "alta_confianza": true
       },
       {
+        "departamento": "San Fernando",
+        "provincia": "Chaco",
+        "tmin_c": -67.4,
+        "severidad": "granizo probable",
+        "btd_c": 2.0,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Curaco",
+        "provincia": "La Pampa",
+        "tmin_c": -67.3,
+        "severidad": "granizo probable",
+        "btd_c": 1.2,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Santa Rosa",
+        "provincia": "Mendoza",
+        "tmin_c": -67.3,
+        "severidad": "granizo probable",
+        "btd_c": 1.5,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Cainguas",
+        "provincia": "Misiones",
+        "tmin_c": -67.3,
+        "severidad": "granizo probable",
+        "btd_c": 1.8,
+        "alta_confianza": true
+      },
+      {
         "departamento": "Libertador General San Martin",
         "provincia": "San Luis",
+        "tmin_c": -67.3,
+        "severidad": "granizo probable",
+        "btd_c": 1.9,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Toay",
+        "provincia": "La Pampa",
+        "tmin_c": -67.0,
+        "severidad": "granizo probable",
+        "btd_c": 1.0,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "General Roca",
+        "provincia": "Cordoba",
+        "tmin_c": -66.8,
+        "severidad": "granizo probable",
+        "btd_c": 1.5,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Quemu Quemu",
+        "provincia": "La Pampa",
+        "tmin_c": -66.8,
+        "severidad": "granizo probable",
+        "btd_c": 0.9,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Libertador General San  Martin",
+        "provincia": "Misiones",
+        "tmin_c": -66.8,
+        "severidad": "granizo probable",
+        "btd_c": 2.2,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Las Colonias",
+        "provincia": "Santa Fe",
+        "tmin_c": -66.8,
+        "severidad": "granizo probable",
+        "btd_c": 1.7,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Tala",
+        "provincia": "Entre Rios",
+        "tmin_c": -66.5,
+        "severidad": "granizo probable",
+        "btd_c": 1.2,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Atreuco",
+        "provincia": "La Pampa",
+        "tmin_c": -66.5,
+        "severidad": "granizo probable",
+        "btd_c": 1.1,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Capital",
+        "provincia": "La Pampa",
+        "tmin_c": -66.5,
+        "severidad": "granizo probable",
+        "btd_c": 0.9,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Villaguay",
+        "provincia": "Entre Rios",
+        "tmin_c": -66.4,
+        "severidad": "granizo probable",
+        "btd_c": 1.8,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Mercedes",
+        "provincia": "Corrientes",
+        "tmin_c": -66.4,
+        "severidad": "granizo probable",
+        "btd_c": 1.8,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Gobernador Dupuy",
+        "provincia": "San Luis",
+        "tmin_c": -66.4,
+        "severidad": "granizo probable",
+        "btd_c": 1.1,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Patagones",
+        "provincia": "Buenos Aires",
+        "tmin_c": -66.3,
+        "severidad": "granizo probable",
+        "btd_c": 1.3,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Conhelo",
+        "provincia": "La Pampa",
+        "tmin_c": -66.3,
+        "severidad": "granizo probable",
+        "btd_c": 0.9,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Guarani",
+        "provincia": "Misiones",
+        "tmin_c": -66.3,
+        "severidad": "granizo probable",
+        "btd_c": 2.0,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Adolfo Alsina",
+        "provincia": "Buenos Aires",
+        "tmin_c": -66.0,
+        "severidad": "granizo probable",
+        "btd_c": 1.2,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Adolfo Gonzales Chaves",
+        "provincia": "Buenos Aires",
         "tmin_c": -66.0,
         "severidad": "granizo probable",
         "btd_c": 1.0,
         "alta_confianza": true
       },
       {
-        "departamento": "Ambato",
-        "provincia": "Catamarca",
+        "departamento": "Victoria",
+        "provincia": "Entre Rios",
+        "tmin_c": -66.0,
+        "severidad": "granizo probable",
+        "btd_c": 1.3,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Presidente Roque Saenz Pena",
+        "provincia": "Cordoba",
+        "tmin_c": -65.8,
+        "severidad": "granizo probable",
+        "btd_c": 1.0,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Chical Co",
+        "provincia": "La Pampa",
         "tmin_c": -65.8,
         "severidad": "granizo probable",
         "btd_c": 1.2,
         "alta_confianza": true
       },
       {
-        "departamento": "Guarani",
-        "provincia": "Misiones",
+        "departamento": "Maraco",
+        "provincia": "La Pampa",
         "tmin_c": -65.8,
         "severidad": "granizo probable",
-        "btd_c": 1.5,
+        "btd_c": 1.0,
         "alta_confianza": true
       },
       {
-        "departamento": "Junin",
-        "provincia": "San Luis",
+        "departamento": "San Martin",
+        "provincia": "Santa Fe",
         "tmin_c": -65.8,
-        "severidad": "granizo probable",
-        "btd_c": 1.2,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Presidente de la Plaza",
-        "provincia": "Chaco",
-        "tmin_c": -65.7,
-        "severidad": "granizo probable",
-        "btd_c": 3.5,
-        "alta_confianza": false
-      },
-      {
-        "departamento": "Capital",
-        "provincia": "La Rioja",
-        "tmin_c": -65.7,
-        "severidad": "granizo probable",
-        "btd_c": 2.5,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Belen",
-        "provincia": "Catamarca",
-        "tmin_c": -65.5,
-        "severidad": "granizo probable",
-        "btd_c": 3.0,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Capayan",
-        "provincia": "Catamarca",
-        "tmin_c": -65.5,
         "severidad": "granizo probable",
         "btd_c": 1.6,
         "alta_confianza": true
       },
       {
-        "departamento": "General Manuel Belgrano",
-        "provincia": "Misiones",
+        "departamento": "Pellegrini",
+        "provincia": "Buenos Aires",
+        "tmin_c": -65.7,
+        "severidad": "granizo probable",
+        "btd_c": 0.8,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "San Luis del Palmar",
+        "provincia": "Corrientes",
+        "tmin_c": -65.7,
+        "severidad": "granizo probable",
+        "btd_c": 1.6,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Loventue",
+        "provincia": "La Pampa",
+        "tmin_c": -65.7,
+        "severidad": "granizo probable",
+        "btd_c": 1.0,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Catrilo",
+        "provincia": "La Pampa",
         "tmin_c": -65.5,
         "severidad": "granizo probable",
-        "btd_c": 1.4,
+        "btd_c": 1.1,
         "alta_confianza": true
       },
       {
-        "departamento": "San Ignacio",
-        "provincia": "Misiones",
-        "tmin_c": -65.5,
-        "severidad": "granizo probable",
-        "btd_c": 1.4,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "General San Martin",
-        "provincia": "La Rioja",
+        "departamento": "Punilla",
+        "provincia": "Cordoba",
         "tmin_c": -65.4,
         "severidad": "granizo probable",
-        "btd_c": 2.2,
+        "btd_c": 1.5,
         "alta_confianza": true
       },
       {
-        "departamento": "San Blas de los Sauces",
-        "provincia": "La Rioja",
+        "departamento": "San Carlos",
+        "provincia": "Mendoza",
         "tmin_c": -65.4,
-        "severidad": "granizo probable",
-        "btd_c": 1.7,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Cainguas",
-        "provincia": "Misiones",
-        "tmin_c": -65.4,
-        "severidad": "granizo probable",
-        "btd_c": 1.4,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Eldorado",
-        "provincia": "Misiones",
-        "tmin_c": -65.4,
-        "severidad": "granizo probable",
-        "btd_c": 1.4,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Capital",
-        "provincia": "Catamarca",
-        "tmin_c": -65.1,
         "severidad": "granizo probable",
         "btd_c": 1.2,
         "alta_confianza": true
       },
       {
-        "departamento": "Chacabuco",
-        "provincia": "San Luis",
+        "departamento": "Laprida",
+        "provincia": "Buenos Aires",
+        "tmin_c": -65.2,
+        "severidad": "granizo probable",
+        "btd_c": 1.2,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Chalileo",
+        "provincia": "La Pampa",
+        "tmin_c": -65.2,
+        "severidad": "granizo probable",
+        "btd_c": 1.1,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "San Rafael",
+        "provincia": "Mendoza",
+        "tmin_c": -65.2,
+        "severidad": "granizo probable",
+        "btd_c": 1.2,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Parana",
+        "provincia": "Entre Rios",
+        "tmin_c": -65.0,
+        "severidad": "posible granizo",
+        "btd_c": 1.2,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Puelen",
+        "provincia": "La Pampa",
+        "tmin_c": -65.0,
+        "severidad": "posible granizo",
+        "btd_c": 1.3,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "General Alvear",
+        "provincia": "Mendoza",
         "tmin_c": -65.0,
         "severidad": "posible granizo",
         "btd_c": 1.1,
         "alta_confianza": true
       },
       {
-        "departamento": "Tinogasta",
-        "provincia": "Catamarca",
-        "tmin_c": -64.8,
-        "severidad": "posible granizo",
-        "btd_c": 3.2,
-        "alta_confianza": false
-      },
-      {
-        "departamento": "Lavalle",
-        "provincia": "Mendoza",
-        "tmin_c": -64.8,
-        "severidad": "posible granizo",
-        "btd_c": 2.0,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Obera",
-        "provincia": "Misiones",
-        "tmin_c": -64.8,
-        "severidad": "posible granizo",
-        "btd_c": 1.4,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Juan Martin de Pueyrredon",
-        "provincia": "San Luis",
-        "tmin_c": -64.8,
+        "departamento": "Colon",
+        "provincia": "Entre Rios",
+        "tmin_c": -64.9,
         "severidad": "posible granizo",
         "btd_c": 1.6,
         "alta_confianza": true
       },
       {
-        "departamento": "Tafi del Valle",
-        "provincia": "Tucuman",
+        "departamento": "Coronel Suarez",
+        "provincia": "Buenos Aires",
+        "tmin_c": -64.9,
+        "severidad": "posible granizo",
+        "btd_c": 1.1,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Tornquist",
+        "provincia": "Buenos Aires",
+        "tmin_c": -64.9,
+        "severidad": "posible granizo",
+        "btd_c": 1.0,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Tres Arroyos",
+        "provincia": "Buenos Aires",
+        "tmin_c": -64.9,
+        "severidad": "posible granizo",
+        "btd_c": 1.0,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Saavedra",
+        "provincia": "Buenos Aires",
         "tmin_c": -64.8,
         "severidad": "posible granizo",
-        "btd_c": 2.7,
+        "btd_c": 1.0,
         "alta_confianza": true
       },
       {
-        "departamento": "General Donovan",
-        "provincia": "Chaco",
+        "departamento": "Colon",
+        "provincia": "Cordoba",
+        "tmin_c": -64.8,
+        "severidad": "posible granizo",
+        "btd_c": 1.3,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Realico",
+        "provincia": "La Pampa",
         "tmin_c": -64.7,
         "severidad": "posible granizo",
-        "btd_c": 2.4,
+        "btd_c": 1.5,
         "alta_confianza": true
       },
       {
-        "departamento": "Famatina",
-        "provincia": "La Rioja",
-        "tmin_c": -64.6,
+        "departamento": "Rancul",
+        "provincia": "La Pampa",
+        "tmin_c": -64.7,
         "severidad": "posible granizo",
         "btd_c": 1.8,
         "alta_confianza": true
       },
       {
-        "departamento": "Juan F. Ibarra",
-        "provincia": "Santiago Del Estero",
+        "departamento": "Rio Primero",
+        "provincia": "Cordoba",
         "tmin_c": -64.6,
         "severidad": "posible granizo",
-        "btd_c": 1.4,
+        "btd_c": 1.5,
         "alta_confianza": true
       },
       {
-        "departamento": "1 de Mayo",
-        "provincia": "Chaco",
+        "departamento": "Castellanos",
+        "provincia": "Santa Fe",
+        "tmin_c": -64.5,
+        "severidad": "posible granizo",
+        "btd_c": 1.8,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Rio Seco",
+        "provincia": "Cordoba",
         "tmin_c": -64.4,
         "severidad": "posible granizo",
-        "btd_c": 1.4,
+        "btd_c": 1.3,
         "alta_confianza": true
       },
       {
-        "departamento": "Libertad",
-        "provincia": "Chaco",
-        "tmin_c": -64.2,
-        "severidad": "posible granizo",
-        "btd_c": 2.8,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "San Javier",
+        "departamento": "Tulumba",
         "provincia": "Cordoba",
-        "tmin_c": -64.2,
+        "tmin_c": -64.4,
         "severidad": "posible granizo",
-        "btd_c": 1.3,
+        "btd_c": 1.9,
         "alta_confianza": true
       },
       {
-        "departamento": "25 de Mayo",
-        "provincia": "Misiones",
+        "departamento": "Lihuel Calel",
+        "provincia": "La Pampa",
         "tmin_c": -64.2,
         "severidad": "posible granizo",
         "btd_c": 1.4,
         "alta_confianza": true
       },
       {
-        "departamento": "Coronel Pringles",
-        "provincia": "San Luis",
+        "departamento": "Rivadavia",
+        "provincia": "Mendoza",
         "tmin_c": -64.2,
         "severidad": "posible granizo",
         "btd_c": 1.3,
         "alta_confianza": true
       },
       {
-        "departamento": "Fray Justo Santa Maria de Oro",
-        "provincia": "Chaco",
-        "tmin_c": -63.9,
-        "severidad": "posible granizo",
-        "btd_c": 1.4,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Valle Viejo",
-        "provincia": "Catamarca",
-        "tmin_c": -63.9,
+        "departamento": "Avellaneda",
+        "provincia": "Rio Negro",
+        "tmin_c": -64.1,
         "severidad": "posible granizo",
         "btd_c": 1.2,
         "alta_confianza": true
       },
       {
-        "departamento": "San Pedro",
-        "provincia": "Misiones",
+        "departamento": "General La Madrid",
+        "provincia": "Buenos Aires",
         "tmin_c": -63.9,
         "severidad": "posible granizo",
-        "btd_c": 1.6,
+        "btd_c": 1.1,
         "alta_confianza": true
       },
       {
-        "departamento": "Salavina",
-        "provincia": "Santiago Del Estero",
-        "tmin_c": -63.9,
+        "departamento": "Puan",
+        "provincia": "Buenos Aires",
+        "tmin_c": -63.8,
+        "severidad": "posible granizo",
+        "btd_c": 1.1,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "San Cayetano",
+        "provincia": "Buenos Aires",
+        "tmin_c": -63.8,
+        "severidad": "posible granizo",
+        "btd_c": 1.1,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Pichi Mahuida",
+        "provincia": "Rio Negro",
+        "tmin_c": -63.8,
+        "severidad": "posible granizo",
+        "btd_c": 1.3,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Rivadavia",
+        "provincia": "Buenos Aires",
+        "tmin_c": -63.5,
+        "severidad": "posible granizo",
+        "btd_c": 0.8,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Santa Maria",
+        "provincia": "Cordoba",
+        "tmin_c": -63.5,
+        "severidad": "posible granizo",
+        "btd_c": 1.8,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Uruguay",
+        "provincia": "Entre Rios",
+        "tmin_c": -63.3,
         "severidad": "posible granizo",
         "btd_c": 1.7,
         "alta_confianza": true
       },
       {
-        "departamento": "Paclin",
-        "provincia": "Catamarca",
-        "tmin_c": -63.8,
+        "departamento": "Limay Mahuida",
+        "provincia": "La Pampa",
+        "tmin_c": -63.3,
         "severidad": "posible granizo",
         "btd_c": 1.2,
         "alta_confianza": true
       },
       {
-        "departamento": "Bermejo",
-        "provincia": "Chaco",
-        "tmin_c": -63.6,
+        "departamento": "Trenque Lauquen",
+        "provincia": "Buenos Aires",
+        "tmin_c": -63.2,
         "severidad": "posible granizo",
-        "btd_c": 1.6,
+        "btd_c": 0.8,
         "alta_confianza": true
       },
       {
-        "departamento": "General Pedernera",
-        "provincia": "San Luis",
-        "tmin_c": -63.6,
-        "severidad": "posible granizo",
-        "btd_c": 1.6,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Fray Mamerto Esquiu",
+        "departamento": "Tinogasta",
         "provincia": "Catamarca",
-        "tmin_c": -63.5,
+        "tmin_c": -63.2,
         "severidad": "posible granizo",
-        "btd_c": 1.2,
-        "alta_confianza": true
+        "btd_c": 4.3,
+        "alta_confianza": false
       },
       {
-        "departamento": "San Fernando",
-        "provincia": "Chaco",
-        "tmin_c": -63.5,
-        "severidad": "posible granizo",
-        "btd_c": 3.0,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Comandante Fernandez",
-        "provincia": "Chaco",
-        "tmin_c": -63.3,
-        "severidad": "posible granizo",
-        "btd_c": 2.1,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Calamuchita",
-        "provincia": "Cordoba",
-        "tmin_c": -63.3,
-        "severidad": "posible granizo",
-        "btd_c": 1.3,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Ojo de Agua",
-        "provincia": "Santiago Del Estero",
-        "tmin_c": -63.3,
+        "departamento": "Vinchina",
+        "provincia": "La Rioja",
+        "tmin_c": -63.2,
         "severidad": "posible granizo",
         "btd_c": 1.9,
         "alta_confianza": true
       },
       {
-        "departamento": "La Cocha",
-        "provincia": "Tucuman",
-        "tmin_c": -63.3,
+        "departamento": "Coronel Pringles",
+        "provincia": "Buenos Aires",
+        "tmin_c": -63.1,
         "severidad": "posible granizo",
-        "btd_c": 1.3,
+        "btd_c": 0.9,
         "alta_confianza": true
       },
       {
-        "departamento": "Santa Rosa",
-        "provincia": "Catamarca",
-        "tmin_c": -63.2,
+        "departamento": "Villarino",
+        "provincia": "Buenos Aires",
+        "tmin_c": -63.0,
         "severidad": "posible granizo",
-        "btd_c": 1.3,
+        "btd_c": 1.1,
         "alta_confianza": true
       },
       {
-        "departamento": "Susques",
-        "provincia": "Jujuy",
-        "tmin_c": -63.2,
-        "severidad": "posible granizo",
-        "btd_c": 2.5,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Sanagasta",
-        "provincia": "La Rioja",
-        "tmin_c": -63.2,
-        "severidad": "posible granizo",
-        "btd_c": 2.1,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Candelaria",
-        "provincia": "Misiones",
-        "tmin_c": -63.2,
-        "severidad": "posible granizo",
-        "btd_c": 1.5,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "9 de  Julio",
-        "provincia": "Santa Fe",
-        "tmin_c": -63.2,
+        "departamento": "Rio Segundo",
+        "provincia": "Cordoba",
+        "tmin_c": -63.0,
         "severidad": "posible granizo",
         "btd_c": 1.4,
         "alta_confianza": true
       },
       {
-        "departamento": "El Alto",
-        "provincia": "Catamarca",
-        "tmin_c": -63.1,
+        "departamento": "Trenel",
+        "provincia": "La Pampa",
+        "tmin_c": -63.0,
+        "severidad": "posible granizo",
+        "btd_c": 1.4,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Utracan",
+        "provincia": "La Pampa",
+        "tmin_c": -63.0,
         "severidad": "posible granizo",
         "btd_c": 1.2,
         "alta_confianza": true
       },
       {
-        "departamento": "General Taboada",
-        "provincia": "Santiago Del Estero",
-        "tmin_c": -63.1,
-        "severidad": "posible granizo",
-        "btd_c": 1.3,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Antofagasta de la Sierra",
-        "provincia": "Catamarca",
-        "tmin_c": -63.0,
-        "severidad": "posible granizo",
-        "btd_c": 3.1,
-        "alta_confianza": false
-      },
-      {
-        "departamento": "Juan B. Alberdi",
-        "provincia": "Tucuman",
-        "tmin_c": -63.0,
-        "severidad": "posible granizo",
-        "btd_c": 1.3,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Rio Cuarto",
-        "provincia": "Cordoba",
+        "departamento": "Gualeguay",
+        "provincia": "Entre Rios",
         "tmin_c": -62.8,
+        "severidad": "posible granizo",
+        "btd_c": 1.1,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "General  Lopez",
+        "provincia": "Santa Fe",
+        "tmin_c": -62.8,
+        "severidad": "posible granizo",
+        "btd_c": 1.1,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Union",
+        "provincia": "Cordoba",
+        "tmin_c": -62.7,
+        "severidad": "posible granizo",
+        "btd_c": 1.3,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Guatrache",
+        "provincia": "La Pampa",
+        "tmin_c": -62.7,
+        "severidad": "posible granizo",
+        "btd_c": 1.1,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Conesa",
+        "provincia": "Rio Negro",
+        "tmin_c": -62.7,
+        "severidad": "posible granizo",
+        "btd_c": 1.2,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Coronel Dorrego",
+        "provincia": "Buenos Aires",
+        "tmin_c": -62.5,
+        "severidad": "posible granizo",
+        "btd_c": 1.1,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "San Justo",
+        "provincia": "Cordoba",
+        "tmin_c": -62.5,
         "severidad": "posible granizo",
         "btd_c": 1.6,
         "alta_confianza": true
       },
       {
-        "departamento": "Independencia",
-        "provincia": "Chaco",
-        "tmin_c": -62.7,
+        "departamento": "Itati",
+        "provincia": "Corrientes",
+        "tmin_c": -62.4,
         "severidad": "posible granizo",
         "btd_c": 1.8,
         "alta_confianza": true
       },
       {
-        "departamento": "Capital",
-        "provincia": "Corrientes",
-        "tmin_c": -62.7,
-        "severidad": "posible granizo",
-        "btd_c": 2.1,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Los Andes",
-        "provincia": "Salta",
-        "tmin_c": -62.7,
-        "severidad": "posible granizo",
-        "btd_c": 2.6,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Santa Maria",
-        "provincia": "Catamarca",
-        "tmin_c": -62.5,
-        "severidad": "posible granizo",
-        "btd_c": 1.9,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "San Cosme",
-        "provincia": "Corrientes",
-        "tmin_c": -62.5,
-        "severidad": "posible granizo",
-        "btd_c": 1.6,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Vera",
-        "provincia": "Santa Fe",
-        "tmin_c": -62.5,
-        "severidad": "posible granizo",
-        "btd_c": 1.6,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "12 de Octubre",
-        "provincia": "Chaco",
-        "tmin_c": -62.4,
-        "severidad": "posible granizo",
-        "btd_c": 1.5,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Ancasti",
-        "provincia": "Catamarca",
+        "departamento": "Tres Lomas",
+        "provincia": "Buenos Aires",
         "tmin_c": -62.3,
         "severidad": "posible granizo",
-        "btd_c": 1.5,
+        "btd_c": 0.8,
         "alta_confianza": true
       },
       {
-        "departamento": "Chacabuco",
-        "provincia": "Chaco",
+        "departamento": "Carlos Tejedor",
+        "provincia": "Buenos Aires",
+        "tmin_c": -62.2,
+        "severidad": "posible granizo",
+        "btd_c": 0.8,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Belen",
+        "provincia": "Catamarca",
+        "tmin_c": -62.2,
+        "severidad": "posible granizo",
+        "btd_c": 6.9,
+        "alta_confianza": false
+      },
+      {
+        "departamento": "General Pinto",
+        "provincia": "Buenos Aires",
+        "tmin_c": -62.1,
+        "severidad": "posible granizo",
+        "btd_c": 1.1,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Capital",
+        "provincia": "Cordoba",
+        "tmin_c": -62.1,
+        "severidad": "posible granizo",
+        "btd_c": 1.7,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Cruz del Eje",
+        "provincia": "Cordoba",
+        "tmin_c": -62.1,
+        "severidad": "posible granizo",
+        "btd_c": 1.7,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Valcheta",
+        "provincia": "Rio Negro",
         "tmin_c": -62.1,
         "severidad": "posible granizo",
         "btd_c": 1.6,
         "alta_confianza": true
       },
       {
-        "departamento": "Ituzaingo",
-        "provincia": "Corrientes",
+        "departamento": "Gualeguaychu",
+        "provincia": "Entre Rios",
         "tmin_c": -62.0,
         "severidad": "posible granizo",
-        "btd_c": 2.4,
+        "btd_c": 1.1,
         "alta_confianza": true
       },
       {
-        "departamento": "San Luis del Palmar",
-        "provincia": "Corrientes",
+        "departamento": "Chapaleufu",
+        "provincia": "La Pampa",
         "tmin_c": -62.0,
-        "severidad": "posible granizo",
-        "btd_c": 2.0,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Quebrachos",
-        "provincia": "Santiago Del Estero",
-        "tmin_c": -62.0,
-        "severidad": "posible granizo",
-        "btd_c": 2.4,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "La Paz",
-        "provincia": "Catamarca",
-        "tmin_c": -61.9,
-        "severidad": "posible granizo",
-        "btd_c": 1.7,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "9 de Julio",
-        "provincia": "Chaco",
-        "tmin_c": -61.9,
-        "severidad": "posible granizo",
-        "btd_c": 1.6,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Capital",
-        "provincia": "Misiones",
-        "tmin_c": -61.9,
-        "severidad": "posible granizo",
-        "btd_c": 1.6,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Leandro N. Alem",
-        "provincia": "Misiones",
-        "tmin_c": -61.7,
-        "severidad": "posible granizo",
-        "btd_c": 1.5,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Metan",
-        "provincia": "Salta",
-        "tmin_c": -61.6,
-        "severidad": "posible granizo",
-        "btd_c": 2.3,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Molinos",
-        "provincia": "Salta",
-        "tmin_c": -61.6,
-        "severidad": "posible granizo",
-        "btd_c": 2.7,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Rio Chico",
-        "provincia": "Tucuman",
-        "tmin_c": -61.6,
-        "severidad": "posible granizo",
-        "btd_c": 1.6,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "2 de Abril",
-        "provincia": "Chaco",
-        "tmin_c": -61.4,
-        "severidad": "posible granizo",
-        "btd_c": 1.7,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "La Poma",
-        "provincia": "Salta",
-        "tmin_c": -61.4,
-        "severidad": "posible granizo",
-        "btd_c": 2.4,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Aguirre",
-        "provincia": "Santiago Del Estero",
-        "tmin_c": -61.4,
-        "severidad": "posible granizo",
-        "btd_c": 1.6,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Belgrano",
-        "provincia": "Santiago Del Estero",
-        "tmin_c": -61.2,
         "severidad": "posible granizo",
         "btd_c": 1.3,
         "alta_confianza": true
       },
       {
-        "departamento": "San Alberto",
-        "provincia": "Cordoba",
-        "tmin_c": -61.1,
-        "severidad": "posible granizo",
-        "btd_c": 1.9,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Tulumba",
-        "provincia": "Cordoba",
-        "tmin_c": -61.1,
-        "severidad": "posible granizo",
-        "btd_c": 1.9,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Chilecito",
-        "provincia": "La Rioja",
-        "tmin_c": -61.1,
-        "severidad": "posible granizo",
-        "btd_c": 2.3,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Iglesia",
-        "provincia": "San Juan",
-        "tmin_c": -61.1,
-        "severidad": "posible granizo",
-        "btd_c": 2.4,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "San Pedro",
-        "provincia": "Jujuy",
-        "tmin_c": -60.9,
-        "severidad": "posible granizo",
-        "btd_c": 2.0,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Independencia",
-        "provincia": "La Rioja",
-        "tmin_c": -60.9,
-        "severidad": "posible granizo",
-        "btd_c": 2.7,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "San Javier",
-        "provincia": "Misiones",
-        "tmin_c": -60.9,
+        "departamento": "El Cuy",
+        "provincia": "Rio Negro",
+        "tmin_c": -61.9,
         "severidad": "posible granizo",
         "btd_c": 1.5,
         "alta_confianza": true
       },
       {
-        "departamento": "General Guemes",
-        "provincia": "Salta",
-        "tmin_c": -60.9,
+        "departamento": "Chacabuco",
+        "provincia": "San Luis",
+        "tmin_c": -61.9,
         "severidad": "posible granizo",
-        "btd_c": 2.1,
+        "btd_c": 1.5,
         "alta_confianza": true
       },
       {
-        "departamento": "Cruz Alta",
-        "provincia": "Tucuman",
-        "tmin_c": -60.9,
+        "departamento": "Lincoln",
+        "provincia": "Buenos Aires",
+        "tmin_c": -61.4,
         "severidad": "posible granizo",
-        "btd_c": 2.7,
+        "btd_c": 1.1,
         "alta_confianza": true
       },
       {
-        "departamento": "Lules",
-        "provincia": "Tucuman",
-        "tmin_c": -60.9,
-        "severidad": "posible granizo",
-        "btd_c": 2.5,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "La Paz",
-        "provincia": "Mendoza",
-        "tmin_c": -60.7,
+        "departamento": "Sarmiento",
+        "provincia": "Chubut",
+        "tmin_c": -61.4,
         "severidad": "posible granizo",
         "btd_c": 1.8,
         "alta_confianza": true
       },
       {
-        "departamento": "San Miguel",
-        "provincia": "Corrientes",
-        "tmin_c": -60.6,
-        "severidad": "posible granizo",
-        "btd_c": 2.5,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "General Angel V. Penaloza",
-        "provincia": "La Rioja",
-        "tmin_c": -60.6,
-        "severidad": "posible granizo",
-        "btd_c": 3.3,
-        "alta_confianza": false
-      },
-      {
-        "departamento": "General Lamadrid",
-        "provincia": "La Rioja",
-        "tmin_c": -60.6,
-        "severidad": "posible granizo",
-        "btd_c": 2.6,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Itati",
-        "provincia": "Corrientes",
-        "tmin_c": -60.4,
-        "severidad": "posible granizo",
-        "btd_c": 2.4,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Rosario de Lerma",
-        "provincia": "Salta",
-        "tmin_c": -60.1,
-        "severidad": "posible granizo",
-        "btd_c": 2.1,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "General Paz",
-        "provincia": "Corrientes",
-        "tmin_c": -59.9,
-        "severidad": "posible granizo",
-        "btd_c": 2.6,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Empedrado",
-        "provincia": "Corrientes",
-        "tmin_c": -59.8,
-        "severidad": "posible granizo",
-        "btd_c": 2.6,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "General Obligado",
-        "provincia": "Santa Fe",
-        "tmin_c": -59.7,
-        "severidad": "posible granizo",
-        "btd_c": 1.9,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "San Javier",
-        "provincia": "Santa Fe",
-        "tmin_c": -59.7,
-        "severidad": "posible granizo",
-        "btd_c": 2.1,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Mburucuya",
-        "provincia": "Corrientes",
-        "tmin_c": -59.5,
-        "severidad": "posible granizo",
-        "btd_c": 2.4,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Coronel Felipe Varela",
-        "provincia": "La Rioja",
-        "tmin_c": -59.4,
-        "severidad": "posible granizo",
-        "btd_c": 2.4,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Apostoles",
-        "provincia": "Misiones",
-        "tmin_c": -59.3,
-        "severidad": "posible granizo",
-        "btd_c": 2.2,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Cruz del Eje",
-        "provincia": "Cordoba",
-        "tmin_c": -59.0,
-        "severidad": "posible granizo",
-        "btd_c": 2.7,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Juarez Celman",
-        "provincia": "Cordoba",
-        "tmin_c": -59.0,
-        "severidad": "posible granizo",
-        "btd_c": 1.9,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Tercero Arriba",
-        "provincia": "Cordoba",
-        "tmin_c": -59.0,
+        "departamento": "General Roca",
+        "provincia": "Rio Negro",
+        "tmin_c": -61.4,
         "severidad": "posible granizo",
         "btd_c": 1.5,
         "alta_confianza": true
       },
       {
-        "departamento": "Beron de Astrada",
-        "provincia": "Corrientes",
-        "tmin_c": -59.0,
-        "severidad": "posible granizo",
-        "btd_c": 3.0,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Chamical",
-        "provincia": "La Rioja",
-        "tmin_c": -59.0,
-        "severidad": "posible granizo",
-        "btd_c": 2.8,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "San Carlos",
-        "provincia": "Salta",
-        "tmin_c": -59.0,
-        "severidad": "posible granizo",
-        "btd_c": 2.4,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Concepcion",
-        "provincia": "Corrientes",
-        "tmin_c": -58.8,
-        "severidad": "posible granizo",
-        "btd_c": 2.4,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Rinconada",
-        "provincia": "Jujuy",
-        "tmin_c": -58.8,
-        "severidad": "posible granizo",
-        "btd_c": 3.6,
-        "alta_confianza": false
-      },
-      {
-        "departamento": "Caucete",
-        "provincia": "San Juan",
-        "tmin_c": -58.6,
-        "severidad": "posible granizo",
-        "btd_c": 2.0,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Castelli",
+        "departamento": "Necochea",
         "provincia": "Buenos Aires",
-        "tmin_c": -58.5,
-        "severidad": "posible granizo",
-        "btd_c": 0.9,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Chascomus",
-        "provincia": "Buenos Aires",
-        "tmin_c": -58.5,
-        "severidad": "posible granizo",
-        "btd_c": 1.3,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "Ischilin",
-        "provincia": "Cordoba",
-        "tmin_c": -58.5,
-        "severidad": "posible granizo",
-        "btd_c": 1.7,
-        "alta_confianza": true
-      },
-      {
-        "departamento": "General Belgrano",
-        "provincia": "Chaco",
-        "tmin_c": -58.4,
+        "tmin_c": -61.2,
         "severidad": "posible granizo",
         "btd_c": 1.6,
         "alta_confianza": true
       },
       {
-        "departamento": "Mayor Luis J. Fontana",
-        "provincia": "Chaco",
-        "tmin_c": -58.3,
+        "departamento": "Iriondo",
+        "provincia": "Santa Fe",
+        "tmin_c": -61.1,
+        "severidad": "posible granizo",
+        "btd_c": 1.7,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Benito Juarez",
+        "provincia": "Buenos Aires",
+        "tmin_c": -60.7,
+        "severidad": "posible granizo",
+        "btd_c": 1.5,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Bahia Blanca",
+        "provincia": "Buenos Aires",
+        "tmin_c": -60.4,
+        "severidad": "posible granizo",
+        "btd_c": 1.1,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Adolfo Alsina",
+        "provincia": "Rio Negro",
+        "tmin_c": -60.4,
+        "severidad": "posible granizo",
+        "btd_c": 1.3,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Los Andes",
+        "provincia": "Salta",
+        "tmin_c": -60.4,
+        "severidad": "posible granizo",
+        "btd_c": 3.9,
+        "alta_confianza": false
+      },
+      {
+        "departamento": "La Poma",
+        "provincia": "Salta",
+        "tmin_c": -60.4,
+        "severidad": "posible granizo",
+        "btd_c": 5.2,
+        "alta_confianza": false
+      },
+      {
+        "departamento": "Deseado",
+        "provincia": "Santa Cruz",
+        "tmin_c": -60.4,
         "severidad": "posible granizo",
         "btd_c": 1.9,
         "alta_confianza": true
       },
       {
-        "departamento": "Santo Tome",
-        "provincia": "Corrientes",
-        "tmin_c": -58.3,
+        "departamento": "San Lorenzo",
+        "provincia": "Santa Fe",
+        "tmin_c": -60.4,
         "severidad": "posible granizo",
-        "btd_c": 3.1,
+        "btd_c": 1.8,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Tafi del Valle",
+        "provincia": "Tucuman",
+        "tmin_c": -60.4,
+        "severidad": "posible granizo",
+        "btd_c": 5.1,
         "alta_confianza": false
       },
       {
-        "departamento": "Concepcion",
-        "provincia": "Misiones",
+        "departamento": "Famatina",
+        "provincia": "La Rioja",
+        "tmin_c": -60.3,
+        "severidad": "posible granizo",
+        "btd_c": 4.8,
+        "alta_confianza": false
+      },
+      {
+        "departamento": "Coronel de Marina L Rosales",
+        "provincia": "Buenos Aires",
+        "tmin_c": -60.2,
+        "severidad": "posible granizo",
+        "btd_c": 1.2,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "San Blas de los Sauces",
+        "provincia": "La Rioja",
+        "tmin_c": -60.2,
+        "severidad": "posible granizo",
+        "btd_c": 4.2,
+        "alta_confianza": false
+      },
+      {
+        "departamento": "Rosario de Lerma",
+        "provincia": "Salta",
+        "tmin_c": -60.2,
+        "severidad": "posible granizo",
+        "btd_c": 4.3,
+        "alta_confianza": false
+      },
+      {
+        "departamento": "Belgrano",
+        "provincia": "Santa Fe",
+        "tmin_c": -60.2,
+        "severidad": "posible granizo",
+        "btd_c": 1.3,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Andalgala",
+        "provincia": "Catamarca",
+        "tmin_c": -60.0,
+        "severidad": "posible granizo",
+        "btd_c": 5.5,
+        "alta_confianza": false
+      },
+      {
+        "departamento": "Santa Maria",
+        "provincia": "Catamarca",
+        "tmin_c": -60.0,
+        "severidad": "posible granizo",
+        "btd_c": 5.2,
+        "alta_confianza": false
+      },
+      {
+        "departamento": "Rivadavia",
+        "provincia": "Santiago Del Estero",
+        "tmin_c": -60.0,
+        "severidad": "posible granizo",
+        "btd_c": 1.9,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Calamuchita",
+        "provincia": "Cordoba",
+        "tmin_c": -59.9,
+        "severidad": "posible granizo",
+        "btd_c": 2.1,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Pirane",
+        "provincia": "Formosa",
+        "tmin_c": -59.9,
+        "severidad": "posible granizo",
+        "btd_c": 2.7,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Arauco",
+        "provincia": "La Rioja",
+        "tmin_c": -59.9,
+        "severidad": "posible granizo",
+        "btd_c": 6.6,
+        "alta_confianza": false
+      },
+      {
+        "departamento": "Monte Hermoso",
+        "provincia": "Buenos Aires",
+        "tmin_c": -59.8,
+        "severidad": "posible granizo",
+        "btd_c": 1.2,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Hucal",
+        "provincia": "La Pampa",
+        "tmin_c": -59.7,
+        "severidad": "posible granizo",
+        "btd_c": 1.2,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Daireaux",
+        "provincia": "Buenos Aires",
+        "tmin_c": -59.6,
+        "severidad": "posible granizo",
+        "btd_c": 0.8,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Marcos Juarez",
+        "provincia": "Cordoba",
+        "tmin_c": -59.6,
+        "severidad": "posible granizo",
+        "btd_c": 1.2,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "San Antonio",
+        "provincia": "Rio Negro",
+        "tmin_c": -59.6,
+        "severidad": "posible granizo",
+        "btd_c": 1.3,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Malargue",
+        "provincia": "Mendoza",
+        "tmin_c": -59.4,
+        "severidad": "posible granizo",
+        "btd_c": 1.2,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Rosario",
+        "provincia": "Santa Fe",
+        "tmin_c": -59.4,
+        "severidad": "posible granizo",
+        "btd_c": 1.9,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Guamini",
+        "provincia": "Buenos Aires",
+        "tmin_c": -59.3,
+        "severidad": "posible granizo",
+        "btd_c": 1.1,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Gaiman",
+        "provincia": "Chubut",
+        "tmin_c": -59.0,
+        "severidad": "posible granizo",
+        "btd_c": 1.2,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Telsen",
+        "provincia": "Chubut",
+        "tmin_c": -59.0,
+        "severidad": "posible granizo",
+        "btd_c": 1.4,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Junin",
+        "provincia": "Buenos Aires",
+        "tmin_c": -58.8,
+        "severidad": "posible granizo",
+        "btd_c": 1.3,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Lujan de Cuyo",
+        "provincia": "Mendoza",
+        "tmin_c": -58.8,
+        "severidad": "posible granizo",
+        "btd_c": 1.0,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Tupungato",
+        "provincia": "Mendoza",
+        "tmin_c": -58.8,
+        "severidad": "posible granizo",
+        "btd_c": 0.9,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Confluencia",
+        "provincia": "Neuquen",
+        "tmin_c": -58.8,
+        "severidad": "posible granizo",
+        "btd_c": 1.3,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Cachi",
+        "provincia": "Salta",
+        "tmin_c": -58.8,
+        "severidad": "posible granizo",
+        "btd_c": 6.1,
+        "alta_confianza": false
+      },
+      {
+        "departamento": "Tafi  Viejo",
+        "provincia": "Tucuman",
+        "tmin_c": -58.8,
+        "severidad": "posible granizo",
+        "btd_c": 4.0,
+        "alta_confianza": false
+      },
+      {
+        "departamento": "9 de julio",
+        "provincia": "Rio Negro",
+        "tmin_c": -58.7,
+        "severidad": "posible granizo",
+        "btd_c": 1.4,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Susques",
+        "provincia": "Jujuy",
+        "tmin_c": -58.6,
+        "severidad": "posible granizo",
+        "btd_c": 6.0,
+        "alta_confianza": false
+      },
+      {
+        "departamento": "Chicoana",
+        "provincia": "Salta",
+        "tmin_c": -58.6,
+        "severidad": "posible granizo",
+        "btd_c": 3.6,
+        "alta_confianza": false
+      },
+      {
+        "departamento": "Antofagasta de la Sierra",
+        "provincia": "Catamarca",
+        "tmin_c": -58.4,
+        "severidad": "posible granizo",
+        "btd_c": 3.9,
+        "alta_confianza": false
+      },
+      {
+        "departamento": "Paso de Indios",
+        "provincia": "Chubut",
+        "tmin_c": -58.4,
+        "severidad": "posible granizo",
+        "btd_c": 1.4,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Islas del Ibicuy",
+        "provincia": "Entre Rios",
         "tmin_c": -58.3,
         "severidad": "posible granizo",
-        "btd_c": 2.0,
+        "btd_c": 1.0,
         "alta_confianza": true
+      },
+      {
+        "departamento": "Poman",
+        "provincia": "Catamarca",
+        "tmin_c": -58.2,
+        "severidad": "posible granizo",
+        "btd_c": 5.3,
+        "alta_confianza": false
+      },
+      {
+        "departamento": "Gastre",
+        "provincia": "Chubut",
+        "tmin_c": -58.2,
+        "severidad": "posible granizo",
+        "btd_c": 1.2,
+        "alta_confianza": true
+      },
+      {
+        "departamento": "Chilecito",
+        "provincia": "La Rioja",
+        "tmin_c": -58.2,
+        "severidad": "posible granizo",
+        "btd_c": 3.3,
+        "alta_confianza": false
       }
     ]
   },
   "inundacion": {
-    "fecha": "2026-12-11",
+    "fecha": "2026-12-13",
     "criterio": "agua nueva >= 200 ha (Sentinel-1, ultimos 12 dias) o lluvia 72 h >= 80 mm (IMERG)",
     "departamentos": [
       {
-        "departamento": "Deseado",
-        "provincia": "Santa Cruz",
-        "agua_nueva_ha": 702965,
-        "lluvia_72h_mm": 54
-      },
-      {
         "departamento": "Guer Aike",
         "provincia": "Santa Cruz",
-        "agua_nueva_ha": 608453,
-        "lluvia_72h_mm": 42
+        "agua_nueva_ha": 838024,
+        "lluvia_72h_mm": 37
+      },
+      {
+        "departamento": "Deseado",
+        "provincia": "Santa Cruz",
+        "agua_nueva_ha": 455154,
+        "lluvia_72h_mm": 95
       },
       {
         "departamento": "Magallanes",
         "provincia": "Santa Cruz",
-        "agua_nueva_ha": 503995,
-        "lluvia_72h_mm": 26
-      },
-      {
-        "departamento": "Rio Cuarto",
-        "provincia": "Cordoba",
-        "agua_nueva_ha": 452425,
-        "lluvia_72h_mm": 38
-      },
-      {
-        "departamento": "General Roca",
-        "provincia": "Cordoba",
-        "agua_nueva_ha": 443150,
-        "lluvia_72h_mm": 50
-      },
-      {
-        "departamento": "Corpen Aike",
-        "provincia": "Santa Cruz",
-        "agua_nueva_ha": 393300,
-        "lluvia_72h_mm": 22
+        "agua_nueva_ha": 363330,
+        "lluvia_72h_mm": 16
       },
       {
         "departamento": "Moreno",
         "provincia": "Santiago Del Estero",
         "agua_nueva_ha": 249538,
-        "lluvia_72h_mm": 45
-      },
-      {
-        "departamento": "Rio Chico",
-        "provincia": "Santa Cruz",
-        "agua_nueva_ha": 217611,
-        "lluvia_72h_mm": 26
+        "lluvia_72h_mm": 62
       },
       {
         "departamento": "Alberdi",
         "provincia": "Santiago Del Estero",
         "agua_nueva_ha": 215765,
-        "lluvia_72h_mm": 82
+        "lluvia_72h_mm": 122
       },
       {
         "departamento": "Villarino",
         "provincia": "Buenos Aires",
         "agua_nueva_ha": 197387,
-        "lluvia_72h_mm": 51
+        "lluvia_72h_mm": 10
       },
       {
         "departamento": "Victoria",
         "provincia": "Entre Rios",
         "agua_nueva_ha": 189753,
-        "lluvia_72h_mm": 37
+        "lluvia_72h_mm": 4
       },
       {
         "departamento": "Malargue",
         "provincia": "Mendoza",
         "agua_nueva_ha": 177780,
-        "lluvia_72h_mm": 35
+        "lluvia_72h_mm": 9
       },
       {
-        "departamento": "Lago Argentino",
+        "departamento": "Corpen Aike",
         "provincia": "Santa Cruz",
-        "agua_nueva_ha": 175223,
-        "lluvia_72h_mm": 39
+        "agua_nueva_ha": 177491,
+        "lluvia_72h_mm": 30
       },
       {
-        "departamento": "Juarez Celman",
-        "provincia": "Cordoba",
-        "agua_nueva_ha": 166374,
-        "lluvia_72h_mm": 28
+        "departamento": "Utracan",
+        "provincia": "La Pampa",
+        "agua_nueva_ha": 161364,
+        "lluvia_72h_mm": 1
       },
       {
         "departamento": "Puan",
         "provincia": "Buenos Aires",
         "agua_nueva_ha": 160102,
-        "lluvia_72h_mm": 32
+        "lluvia_72h_mm": 3
       },
       {
         "departamento": "Cochinoca",
@@ -1542,145 +1686,169 @@
         "departamento": "Almirante Brown",
         "provincia": "Chaco",
         "agua_nueva_ha": 145039,
-        "lluvia_72h_mm": 76
+        "lluvia_72h_mm": 23
       },
       {
         "departamento": "Patagones",
         "provincia": "Buenos Aires",
         "agua_nueva_ha": 137911,
-        "lluvia_72h_mm": 5
+        "lluvia_72h_mm": 8
       },
       {
-        "departamento": "Presidente Roque Saenz Pena",
-        "provincia": "Cordoba",
-        "agua_nueva_ha": 127029,
-        "lluvia_72h_mm": 35
+        "departamento": "Avellaneda",
+        "provincia": "Rio Negro",
+        "agua_nueva_ha": 131869,
+        "lluvia_72h_mm": 3
+      },
+      {
+        "departamento": "Lago Argentino",
+        "provincia": "Santa Cruz",
+        "agua_nueva_ha": 119296,
+        "lluvia_72h_mm": 38
       },
       {
         "departamento": "Gualeguay",
         "provincia": "Entre Rios",
         "agua_nueva_ha": 107419,
-        "lluvia_72h_mm": 27
+        "lluvia_72h_mm": 5
       },
       {
-        "departamento": "Lago Buenos Aires",
-        "provincia": "Santa Cruz",
-        "agua_nueva_ha": 104814,
-        "lluvia_72h_mm": 22
-      },
-      {
-        "departamento": "General Villegas",
-        "provincia": "Buenos Aires",
-        "agua_nueva_ha": 94916,
-        "lluvia_72h_mm": 32
-      },
-      {
-        "departamento": "General  Lopez",
-        "provincia": "Santa Fe",
-        "agua_nueva_ha": 88302,
-        "lluvia_72h_mm": 35
+        "departamento": "Loventue",
+        "provincia": "La Pampa",
+        "agua_nueva_ha": 98323,
+        "lluvia_72h_mm": 4
       },
       {
         "departamento": "Tornquist",
         "provincia": "Buenos Aires",
         "agua_nueva_ha": 87294,
-        "lluvia_72h_mm": 39
+        "lluvia_72h_mm": 6
       },
       {
         "departamento": "Poman",
         "provincia": "Catamarca",
-        "agua_nueva_ha": 84788,
-        "lluvia_72h_mm": 19
+        "agua_nueva_ha": 83422,
+        "lluvia_72h_mm": 20
       },
       {
-        "departamento": "Rancul",
-        "provincia": "La Pampa",
-        "agua_nueva_ha": 76975,
-        "lluvia_72h_mm": 37
-      },
-      {
-        "departamento": "Loventue",
-        "provincia": "La Pampa",
-        "agua_nueva_ha": 76292,
-        "lluvia_72h_mm": 13
-      },
-      {
-        "departamento": "Martires",
+        "departamento": "Sarmiento",
         "provincia": "Chubut",
-        "agua_nueva_ha": 75475,
-        "lluvia_72h_mm": 10
+        "agua_nueva_ha": 80793,
+        "lluvia_72h_mm": 54
       },
       {
         "departamento": "Jachal",
         "provincia": "San Juan",
         "agua_nueva_ha": 73823,
-        "lluvia_72h_mm": 41
+        "lluvia_72h_mm": 11
       },
       {
         "departamento": "Tapalque",
         "provincia": "Buenos Aires",
         "agua_nueva_ha": 72454,
-        "lluvia_72h_mm": 23
-      },
-      {
-        "departamento": "Rio Grande",
-        "provincia": "Tierra Del Fuego",
-        "agua_nueva_ha": 71505,
-        "lluvia_72h_mm": 2
+        "lluvia_72h_mm": 20
       },
       {
         "departamento": "Yavi",
         "provincia": "Jujuy",
         "agua_nueva_ha": 70022,
-        "lluvia_72h_mm": 6
+        "lluvia_72h_mm": 0
       },
       {
         "departamento": "Ojo de Agua",
         "provincia": "Santiago Del Estero",
-        "agua_nueva_ha": 69374,
-        "lluvia_72h_mm": 67
+        "agua_nueva_ha": 69361,
+        "lluvia_72h_mm": 22
+      },
+      {
+        "departamento": "Tinogasta",
+        "provincia": "Catamarca",
+        "agua_nueva_ha": 68721,
+        "lluvia_72h_mm": 22
       },
       {
         "departamento": "San Rafael",
         "provincia": "Mendoza",
         "agua_nueva_ha": 67527,
-        "lluvia_72h_mm": 57
+        "lluvia_72h_mm": 32
       },
       {
-        "departamento": "Sarmiento",
-        "provincia": "Chubut",
-        "agua_nueva_ha": 67482,
-        "lluvia_72h_mm": 2
+        "departamento": "Rio Chico",
+        "provincia": "Santa Cruz",
+        "agua_nueva_ha": 65135,
+        "lluvia_72h_mm": 38
       },
       {
-        "departamento": "Utracan",
-        "provincia": "La Pampa",
-        "agua_nueva_ha": 67313,
-        "lluvia_72h_mm": 15
-      },
-      {
-        "departamento": "Tinogasta",
-        "provincia": "Catamarca",
-        "agua_nueva_ha": 65401,
-        "lluvia_72h_mm": 36
-      },
-      {
-        "departamento": "Tercero Arriba",
+        "departamento": "Tulumba",
         "provincia": "Cordoba",
-        "agua_nueva_ha": 63336,
-        "lluvia_72h_mm": 42
+        "agua_nueva_ha": 61666,
+        "lluvia_72h_mm": 115
+      },
+      {
+        "departamento": "Hucal",
+        "provincia": "La Pampa",
+        "agua_nueva_ha": 61593,
+        "lluvia_72h_mm": 1
       },
       {
         "departamento": "Olavarria",
         "provincia": "Buenos Aires",
         "agua_nueva_ha": 60866,
-        "lluvia_72h_mm": 51
+        "lluvia_72h_mm": 8
       },
       {
         "departamento": "Rinconada",
         "provincia": "Jujuy",
-        "agua_nueva_ha": 60278,
-        "lluvia_72h_mm": 0
+        "agua_nueva_ha": 59165,
+        "lluvia_72h_mm": 2
+      },
+      {
+        "departamento": "Garay",
+        "provincia": "Santa Fe",
+        "agua_nueva_ha": 56958,
+        "lluvia_72h_mm": 3
+      },
+      {
+        "departamento": "General  Lopez",
+        "provincia": "Santa Fe",
+        "agua_nueva_ha": 55722,
+        "lluvia_72h_mm": 13
+      },
+      {
+        "departamento": "Ayacucho",
+        "provincia": "Buenos Aires",
+        "agua_nueva_ha": 54587,
+        "lluvia_72h_mm": 45
+      },
+      {
+        "departamento": "Santa Maria",
+        "provincia": "Catamarca",
+        "agua_nueva_ha": 54438,
+        "lluvia_72h_mm": 9
+      },
+      {
+        "departamento": "San Javier",
+        "provincia": "Santa Fe",
+        "agua_nueva_ha": 51622,
+        "lluvia_72h_mm": 6
+      },
+      {
+        "departamento": "Martires",
+        "provincia": "Chubut",
+        "agua_nueva_ha": 50438,
+        "lluvia_72h_mm": 42
+      },
+      {
+        "departamento": "Pila",
+        "provincia": "Buenos Aires",
+        "agua_nueva_ha": 49247,
+        "lluvia_72h_mm": 51
+      },
+      {
+        "departamento": "Belen",
+        "provincia": "Catamarca",
+        "agua_nueva_ha": 49131,
+        "lluvia_72h_mm": 10
       }
     ]
   },

@@ -1,75 +1,75 @@
 {
-  "fecha": "2026-12-16",
+  "fecha": "2026-12-18",
   "lotes": [
     {
       "id": "demo",
       "nombre": "Lote demo (Pampa)",
-      "tile": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/fa4b0821c90d0394af55c1cceb9b5c2d-8b7a71d83ed0afac2f57c3ad35bdf750/tiles/{z}/{x}/{y}",
+      "tile": "https://earthengine.googleapis.com/v1/projects/monitor-satelital-501221/maps/78178f9ba25c8ab3033e478062c5155f-a586ebd445a8d72f98627738466ec05c/tiles/{z}/{x}/{y}",
       "zonas": [
         {
           "zona": 0,
-          "ndvi_medio": 0.175,
-          "area_ha": 36.9
+          "ndvi_medio": 0.174,
+          "area_ha": 35.4
         },
         {
           "zona": 1,
-          "ndvi_medio": 0.439,
-          "area_ha": 31.4
+          "ndvi_medio": 0.431,
+          "area_ha": 30.3
         },
         {
           "zona": 2,
-          "ndvi_medio": 0.678,
-          "area_ha": 33.3
+          "ndvi_medio": 0.675,
+          "area_ha": 35.8
         }
       ],
       "serie": [
         {
-          "fecha": "2026-01-20",
-          "ndvi": 0.427
+          "fecha": "2026-01-22",
+          "ndvi": 0.422
         },
         {
-          "fecha": "2026-02-19",
-          "ndvi": 0.373
+          "fecha": "2026-02-21",
+          "ndvi": 0.366
         },
         {
-          "fecha": "2026-03-21",
+          "fecha": "2026-03-23",
           "ndvi": 0.454
         },
         {
-          "fecha": "2026-04-20",
+          "fecha": "2026-04-22",
           "ndvi": 0.477
         },
         {
-          "fecha": "2026-05-20",
-          "ndvi": 0.45
+          "fecha": "2026-05-22",
+          "ndvi": 0.439
         },
         {
-          "fecha": "2026-06-19",
+          "fecha": "2026-06-21",
           "ndvi": 0.396
         },
         {
-          "fecha": "2026-07-19",
-          "ndvi": 0.38
+          "fecha": "2026-07-21",
+          "ndvi": 0.292
         },
         {
-          "fecha": "2026-08-18",
+          "fecha": "2026-08-20",
           "ndvi": 0.4
         },
         {
-          "fecha": "2026-09-17",
-          "ndvi": 0.379
+          "fecha": "2026-09-19",
+          "ndvi": 0.373
         },
         {
-          "fecha": "2026-10-17",
-          "ndvi": 0.374
+          "fecha": "2026-10-19",
+          "ndvi": 0.386
         },
         {
-          "fecha": "2026-11-16",
+          "fecha": "2026-11-18",
           "ndvi": 0.461
         },
         {
-          "fecha": "2026-12-16",
-          "ndvi": 0.437
+          "fecha": "2026-12-18",
+          "ndvi": 0.44
         }
       ],
       "centro": [

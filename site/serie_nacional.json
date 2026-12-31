@@ -1,12 +1,5 @@
 [
   {
-    "fecha": "2026-07-05",
-    "ndvi_medio": 0.418,
-    "deptos_granizo": 0,
-    "deptos_helada_bajo0": 141,
-    "deptos_inundacion": 40
-  },
-  {
     "fecha": "2026-07-06",
     "ndvi_medio": 0.418,
     "deptos_granizo": 3,
@@ -837,6 +830,13 @@
     "ndvi_medio": 0.433,
     "deptos_granizo": 217,
     "deptos_helada_bajo0": 18,
+    "deptos_inundacion": 40
+  },
+  {
+    "fecha": "2026-12-31",
+    "ndvi_medio": 0.433,
+    "deptos_granizo": 362,
+    "deptos_helada_bajo0": 19,
     "deptos_inundacion": 40
   }
 ]
